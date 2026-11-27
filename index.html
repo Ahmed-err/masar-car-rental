@@ -146,6 +146,8 @@ footer a { color: var(--signal); font-weight: 700; }
 	.receipt { position: static; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+/* never scroll sideways on phones, whatever pokes out */
+html, body { overflow-x: clip; }
 </style>
 </head>
 <body>
